@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  button {
+    font-family: inherit;
+  }
+}
+
+@layer components {
+  .field-input {
+    @apply w-full rounded-md border bg-panel text-text px-2 py-1 text-sm outline-none transition-colors;
+    border-color: theme("colors.border");
+  }
+  .field-input:focus {
+    border-color: theme("colors.borderFocus");
+  }
+  .field-input.invalid {
+    border-color: theme("colors.borderError");
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md border px-4 py-2 text-sm font-semibold transition-colors;
+  }
+
+  .btn-default {
+    @apply btn bg-panel text-text hover:bg-panelActive;
+    border-color: theme("colors.border");
+  }
+  .btn-primary {
+    @apply btn bg-primary text-[#0f141e] hover:bg-primaryHover;
+    border-color: theme("colors.borderFocus");
+  }
+  .btn-primary[disabled] {
+    @apply bg-primaryDisabled text-textDim cursor-not-allowed;
+    border-color: theme("colors.border");
+  }
+  .btn-danger {
+    @apply btn bg-danger text-[#180c0c] hover:bg-dangerHover;
+    border-color: theme("colors.border");
+  }
+}

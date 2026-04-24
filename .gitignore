@@ -1,31 +1,28 @@
-# --- Python bytecode / caches ---
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
+# --- Node / Vite ---
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
 
-# --- Virtual environments ---
+# --- Logs ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Environments ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 .venv/
 venv/
-env/
-ENV/
-.env
 
-# --- Distribution / packaging ---
-build/
-dist/
-*.egg-info/
-*.egg
-pip-wheel-metadata/
-
-# --- Test / coverage ---
-.pytest_cache/
-.coverage
-htmlcov/
-.tox/
-.nox/
-
-# --- IDEs / editors ---
+# --- Editor / IDE ---
 .vscode/
 .idea/
 *.swp
@@ -36,5 +33,8 @@ htmlcov/
 Thumbs.db
 desktop.ini
 
-# --- Logs ---
-*.log
+# --- Build / test artefacts ---
+coverage/
+.nyc_output/
+.cache/
+*.tsbuildinfo
